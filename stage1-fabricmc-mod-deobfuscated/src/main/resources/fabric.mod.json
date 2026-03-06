@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "grshiftcart",
+  "version": "1.0.22",
+  "name": "Hide Item Frame",
+  "description": "Hide the frame if it contains an item",
+  "license": "CC0-1.0",
+  "icon": "assets/grshift/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "cc.rshift.RShiftClient"
+    ],
+    "main": [
+      "com.example.ExampleMod"
+    ]
+  },
+  "mixins": [
+    "grshift.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api-base": ">=0.4.35",
+    "fabric-resource-loader-v0": ">=0.11.14",
+    "fabric-networking-api-v1": ">=3.1.1"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/lwjgl-nanovg-3.3.3-natives-linux.jar"
+    },
+    {
+      "file": "META-INF/jars/lwjgl-nanovg-3.3.3-natives-macos-arm64.jar"
+    },
+    {
+      "file": "META-INF/jars/lwjgl-nanovg-3.3.3-natives-macos.jar"
+    },
+    {
+      "file": "META-INF/jars/lwjgl-nanovg-3.3.3-natives-windows.jar"
+    },
+    {
+      "file": "META-INF/jars/lwjgl-nanovg-3.3.3.jar"
+    }
+  ]
+}
